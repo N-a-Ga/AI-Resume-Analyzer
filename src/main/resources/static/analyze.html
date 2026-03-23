@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Resume Analysis - AI Resume Analyzer</title>
+
+    <style>
+
+        body{
+        font-family:Arial, sans-serif;
+        background:linear-gradient(135deg,#1e3c72,#2a5298);
+        height:100vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        margin:0;
+        }
+
+        .container{
+        background:white;
+        padding:40px;
+        border-radius:12px;
+        width:520px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.25);
+        text-align:center;
+        }
+
+        h2{
+        color:#2a5298;
+        margin-bottom:20px;
+        }
+
+        input[type=file]{
+        margin:10px 0;
+        }
+
+        textarea{
+        width:100%;
+        padding:10px;
+        border-radius:6px;
+        border:1px solid #ccc;
+        margin-top:10px;
+        }
+
+        button{
+        background:#2a5298;
+        color:white;
+        border:none;
+        padding:12px 20px;
+        border-radius:6px;
+        font-size:16px;
+        cursor:pointer;
+        margin-top:15px;
+        width:100%;
+        }
+
+        button:hover{
+        background:#1e3c72;
+        }
+
+        #timer{
+        margin-top:15px;
+        font-weight:bold;
+        color:#2a5298;
+        }
+
+        #processing{
+        display:none;
+        margin-top:20px;
+        }
+
+        #status{
+        margin-top:10px;
+        font-style:italic;
+        }
+
+        .dashboard{
+        margin-top:20px;
+        display:block;
+        color:#2a5298;
+        text-decoration:none;
+        font-weight:bold;
+        }
+
+    </style>
+
+    <script>
+
+        let seconds = 0;
+        let timer;
+
+        function startProcessing(){
+
+        seconds = 0;
+
+        document.getElementById("processing").style.display="block";
+
+        timer = setInterval(function(){
+
+        seconds++;
+
+        document.getElementById("timer").innerText =
+        "Processing Time: " + seconds + " seconds";
+
+        },1000);
+
+        simulateStatus();
+
+        // submit form after a short delay
+        setTimeout(function(){
+        document.getElementById("resumeForm").submit();
+        },100);
+
+        }
+
+        function simulateStatus(){
+
+        setTimeout(()=>{
+        document.getElementById("status").innerText="Extracting text from resume...";
+        },800);
+
+        setTimeout(()=>{
+        document.getElementById("status").innerText="Analyzing with AI...";
+        },2000);
+
+        setTimeout(()=>{
+        document.getElementById("status").innerText="Generating AI results...";
+        },3200);
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Resume Analysis</h2>
+
+    <form id="resumeForm" action="/upload" method="post" enctype="multipart/form-data">
+
+        <label>Select Resume</label><br> <input type="file" name="file" required>
+
+        <br><br>
+
+        <label>Paste Job Description</label>
+
+        <textarea name="jobDescription" rows="6" required></textarea>
+
+        <button type="button" onclick="startProcessing()">Analyze Resume</button>
+
+    </form>
+
+    <div id="timer"></div>
+
+    <div id="processing">
+
+        <h3>Processing...</h3>
+
+        <p id="status">Uploading resume...</p>
+
+    </div>
+
+    <a class="dashboard" href="/dashboard.html">←Back to Dashboard</a>
+
+</div>
+
+</body>
+
+</html>

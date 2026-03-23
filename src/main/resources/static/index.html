@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+
+    <style>
+        body{
+        font-family:Arial, sans-serif;
+        background:linear-gradient(135deg,#1e3c72,#2a5298);
+        height:100vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        margin:0;
+        }
+
+        .container{
+        background:white;
+        padding:50px;
+        border-radius:12px;
+        width:650px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.25);
+        text-align:center;
+        }
+
+        h1{
+        color:#2a5298;
+        margin-bottom:20px;
+        }
+
+        p{
+        color:#444;
+        font-size:15px;
+        line-height:1.6;
+        margin-bottom:18px;
+        }
+
+        .buttons{
+        margin-top:25px;
+        }
+
+        button{
+        padding:12px 25px;
+        margin:10px;
+        border:none;
+        border-radius:6px;
+        font-size:16px;
+        cursor:pointer;
+        }
+
+        .login{
+        background:#2a5298;
+        color:white;
+        }
+
+        .signup{
+        background:#ff9800;
+        color:white;
+        }
+
+        button:hover{
+        opacity:0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Resume Analyzer </h1>
+
+    <p>
+        The AI Resume Analyzer is an intelligent system designed to evaluate resumes against job descriptions using advanced cloud-based large language models. It helps job seekers understand how well their resumes match specific roles by analyzing skills, experience, and relevant keywords.
+    </p>
+
+    <p>
+        The system uses <b>Groq API</b> to access high-performance LLMs, enabling fast and accurate resume analysis. This approach ensures quick response times and scalable performance without requiring heavy local setup.
+    </p>
+
+    <p>
+        The application is built using a <b>Spring Boot backend</b> with a clean web interface developed using HTML, CSS, and JavaScript. Users can securely create accounts, upload resumes, provide job descriptions, and receive AI-powered insights and improvement suggestions.
+    </p>
+
+    <p>
+        Key features include skill matching, gap analysis, grammar checking, and personalized recommendations to enhance resume quality and job readiness.
+    </p>
+
+    <div class="buttons">
+        <button class="login" onclick="location.href='login.html'">
+            Login
+        </button>
+
+        <button class="signup" onclick="location.href='signup.html'">
+            Sign Up
+        </button>
+    </div>
+
+</div>
+
+</body>
+</html>

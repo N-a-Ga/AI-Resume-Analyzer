@@ -1,0 +1,28 @@
+AI Resume Analyzer - Instructions
+
+Requirements:
+- Java 21+
+- Maven
+- MongoDB (running locally)
+- Internet connection
+
+Steps to run:
+
+1. Open project in IntelliJ or any IDE
+2. Open application.properties file
+3. Add your Groq API key:
+
+   groq.api.key=YOUR_API_KEY
+
+4. Run ResumeAnalyzerApplication.java
+5. Open browser and go to:
+   http://localhost:8080
+
+Features:
+- Resume upload
+- Job description matching
+- AI-based analysis
+- Skill gap detection
+
+Note:
+- API key is not included for security reasons

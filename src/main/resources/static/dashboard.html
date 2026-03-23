@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Dashboard - AI Resume Analyzer</title>
+
+    <style>
+
+        body{
+        font-family:Arial, sans-serif;
+        background:linear-gradient(135deg,#1e3c72,#2a5298);
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        margin:0;
+        }
+
+        .card{
+        background:white;
+        padding:40px;
+        width:520px;
+        border-radius:12px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.25);
+        text-align:center;
+        }
+
+        h1{
+        color:#2a5298;
+        margin-bottom:10px;
+        }
+
+        p{
+        color:#444;
+        margin-bottom:30px;
+        }
+
+        .button{
+        display:block;
+        width:100%;
+        padding:14px;
+        margin:10px 0;
+        background:#2a5298;
+        color:white;
+        border:none;
+        border-radius:6px;
+        font-size:16px;
+        cursor:pointer;
+        text-decoration:none;
+        }
+
+        .button:hover{
+        background:#1e3c72;
+        }
+
+        .logout{
+        background:#e74c3c;
+        }
+
+        .logout:hover{
+        background:#c0392b;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>Welcome</h1>
+
+    <p>Select an option below to begin.</p>
+
+    <a class="button" href="/analyze.html">
+        Start Resume Analysis
+    </a>
+
+    <a class="button" href="/login.html">
+        Switch Account
+    </a>
+
+    <a class="button logout" href="/login.html">
+        Logout
+    </a>
+
+</div>
+
+</body>
+</html>
